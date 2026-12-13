@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Kingdom of Aldermere",
+    "adjective": "Aldermere",
+    "color": [
+      84,
+      118,
+      150
+    ],
+    "personality": "balanced"
+  },
+  {
+    "name": "Duchy of Karsten",
+    "adjective": "Karsten",
+    "color": [
+      110,
+      140,
+      92
+    ],
+    "personality": "expansionist"
+  },
+  {
+    "name": "Republic of Valmora",
+    "adjective": "Valmora",
+    "color": [
+      170,
+      132,
+      78
+    ],
+    "personality": "economic"
+  },
+  {
+    "name": "Empire of Ostrava",
+    "adjective": "Ostravan",
+    "color": [
+      150,
+      92,
+      112
+    ],
+    "personality": "aggressive"
+  },
+  {
+    "name": "Principality of Tellin",
+    "adjective": "Tellin",
+    "color": [
+      88,
+      142,
+      140
+    ],
+    "personality": "diplomatic"
+  },
+  {
+    "name": "Khanate of Zarun",
+    "adjective": "Zarun",
+    "color": [
+      176,
+      104,
+      74
+    ],
+    "personality": "expansionist"
+  },
+  {
+    "name": "Confederation of Hale",
+    "adjective": "Hale",
+    "color": [
+      120,
+      112,
+      160
+    ],
+    "personality": "defensive"
+  },
+  {
+    "name": "Sultanate of Qaren",
+    "adjective": "Qaren",
+    "color": [
+      160,
+      150,
+      84
+    ],
+    "personality": "economic"
+  },
+  {
+    "name": "Free Cities of Brenn",
+    "adjective": "Brenn",
+    "color": [
+      96,
+      128,
+      112
+    ],
+    "personality": "diplomatic"
+  },
+  {
+    "name": "Realm of Dravos",
+    "adjective": "Dravos",
+    "color": [
+      138,
+      98,
+      86
+    ],
+    "personality": "aggressive"
+  },
+  {
+    "name": "Marches of Fennick",
+    "adjective": "Fennick",
+    "color": [
+      112,
+      126,
+      148
+    ],
+    "personality": "defensive"
+  },
+  {
+    "name": "Theocracy of Selune",
+    "adjective": "Selune",
+    "color": [
+      154,
+      120,
+      138
+    ],
+    "personality": "balanced"
+  }
+]

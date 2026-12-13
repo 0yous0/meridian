@@ -1,0 +1,83 @@
+{
+  "farm": {
+    "label": "Farm",
+    "icon": "food",
+    "gold": 45,
+    "mat": 8,
+    "turns": 3,
+    "max": 6,
+    "unlock": null,
+    "desc": "+35% food per level."
+  },
+  "market": {
+    "label": "Market",
+    "icon": "gold",
+    "gold": 70,
+    "mat": 10,
+    "turns": 4,
+    "max": 6,
+    "unlock": null,
+    "desc": "+25% tax and +1.5 trade income per level."
+  },
+  "barracks": {
+    "label": "Castle",
+    "icon": "army",
+    "gold": 80,
+    "mat": 20,
+    "turns": 4,
+    "max": 6,
+    "unlock": null,
+    "desc": "Trains soldiers faster (+400 recruits per tick per level), adds troop capacity and stability."
+  },
+  "walls": {
+    "label": "Defensive Line",
+    "icon": "shield",
+    "gold": 90,
+    "mat": 35,
+    "turns": 5,
+    "max": 6,
+    "unlock": null,
+    "desc": "Palisades, walls, trenches and bunkers along the border: +14 fortification per level, drawn on the map."
+  },
+  "workshop": {
+    "label": "Workshop",
+    "icon": "prod",
+    "gold": 85,
+    "mat": 15,
+    "turns": 4,
+    "max": 6,
+    "unlock": "toolmaking",
+    "desc": "+50% production per level."
+  },
+  "port": {
+    "label": "Port",
+    "icon": "port",
+    "gold": 100,
+    "mat": 25,
+    "turns": 5,
+    "max": 4,
+    "unlock": "seafaring",
+    "coastal": true,
+    "desc": "+2.5 trade, +1.5 food; sea transport and naval supply."
+  },
+  "university": {
+    "label": "University",
+    "icon": "research",
+    "gold": 140,
+    "mat": 25,
+    "turns": 6,
+    "max": 6,
+    "unlock": "scholarship",
+    "desc": "+3 research per level."
+  },
+  "admin_center": {
+    "label": "Administrative Center",
+    "icon": "crown",
+    "gold": 160,
+    "mat": 30,
+    "turns": 6,
+    "max": 6,
+    "unlock": "bureaucracy",
+    "desc": "+3 administrative capacity, +3 stability per level."
+  }
+}

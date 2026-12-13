@@ -1,0 +1,394 @@
+[
+  {
+    "id": "harvest",
+    "title": "Bountiful Harvest",
+    "scope": "nation",
+    "weight": 0.7,
+    "text": "Favourable weather has filled the granaries across your realm.",
+    "choices": [
+      {
+        "label": "Celebrate the harvest",
+        "effects": [
+          {
+            "op": "food",
+            "value": 60
+          },
+          {
+            "op": "stability_all",
+            "value": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "famine",
+    "title": "Famine",
+    "scope": "region",
+    "weight": 1.0,
+    "text": "Crops have failed around {region}. People are leaving the fields.",
+    "choices": [
+      {
+        "label": "Open the granaries (-45 food)",
+        "effects": [
+          {
+            "op": "food",
+            "value": -45
+          },
+          {
+            "op": "stability_region",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "label": "Do nothing",
+        "effects": [
+          {
+            "op": "pop_pct",
+            "value": -0.06
+          },
+          {
+            "op": "stability_region",
+            "value": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "discovery",
+    "title": "Resource Discovery",
+    "scope": "region",
+    "weight": 0.5,
+    "text": "Prospectors report a new deposit near {region}.",
+    "choices": [
+      {
+        "label": "Begin exploitation",
+        "effects": [
+          {
+            "op": "discover",
+            "value": 1
+          },
+          {
+            "op": "gold",
+            "value": -30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boom",
+    "title": "Economic Boom",
+    "scope": "nation",
+    "weight": 0.6,
+    "text": "Merchants report record trade. Treasuries swell.",
+    "choices": [
+      {
+        "label": "Tax the windfall",
+        "effects": [
+          {
+            "op": "gold_pct",
+            "value": 0.35
+          },
+          {
+            "op": "stability_all",
+            "value": -1
+          }
+        ]
+      },
+      {
+        "label": "Reinvest in the people",
+        "effects": [
+          {
+            "op": "gold_pct",
+            "value": 0.15
+          },
+          {
+            "op": "stability_all",
+            "value": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crisis",
+    "title": "Economic Crisis",
+    "scope": "nation",
+    "weight": 0.7,
+    "text": "A credit crunch among merchant houses threatens the treasury.",
+    "choices": [
+      {
+        "label": "Bail out the merchants",
+        "effects": [
+          {
+            "op": "gold_pct",
+            "value": -0.25
+          },
+          {
+            "op": "stability_all",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "label": "Let them fail",
+        "effects": [
+          {
+            "op": "gold_pct",
+            "value": -0.1
+          },
+          {
+            "op": "stability_all",
+            "value": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unrest",
+    "title": "Political Unrest",
+    "scope": "region",
+    "weight": 1.0,
+    "text": "Crowds gather in {region}, angry about conditions.",
+    "choices": [
+      {
+        "label": "Make concessions (-40 gold)",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -40
+          },
+          {
+            "op": "stability_region",
+            "value": 12
+          }
+        ]
+      },
+      {
+        "label": "Send the guards",
+        "effects": [
+          {
+            "op": "stability_region",
+            "value": 4
+          },
+          {
+            "op": "pop_pct",
+            "value": -0.02
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disaster",
+    "title": "Natural Disaster",
+    "scope": "region",
+    "weight": 0.35,
+    "text": "A violent storm has struck {region}.",
+    "choices": [
+      {
+        "label": "Fund relief (-50 gold)",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -50
+          },
+          {
+            "op": "pop_pct",
+            "value": -0.01
+          }
+        ]
+      },
+      {
+        "label": "Leave them to recover",
+        "effects": [
+          {
+            "op": "pop_pct",
+            "value": -0.05
+          },
+          {
+            "op": "destroy_building",
+            "value": 1
+          },
+          {
+            "op": "stability_region",
+            "value": -6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plague",
+    "title": "Plague",
+    "scope": "region",
+    "weight": 0.4,
+    "text": "Sickness spreads through crowded {region}.",
+    "choices": [
+      {
+        "label": "Quarantine the district (-30 gold)",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -30
+          },
+          {
+            "op": "pop_pct",
+            "value": -0.03
+          }
+        ]
+      },
+      {
+        "label": "Pray and wait",
+        "effects": [
+          {
+            "op": "pop_pct",
+            "value": -0.09
+          },
+          {
+            "op": "stability_region",
+            "value": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "migration",
+    "title": "Migration",
+    "scope": "region",
+    "weight": 0.6,
+    "text": "Families from troubled lands settle in {region}.",
+    "choices": [
+      {
+        "label": "Welcome them",
+        "effects": [
+          {
+            "op": "pop_pct",
+            "value": 0.07
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "border",
+    "title": "Border Incident",
+    "scope": "nation",
+    "weight": 0.45,
+    "text": "Soldiers of {other} clashed with your patrols near the frontier.",
+    "choices": [
+      {
+        "label": "Send an apology gift (-35 gold)",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -35
+          },
+          {
+            "op": "opinion_other",
+            "value": 10
+          }
+        ]
+      },
+      {
+        "label": "Lodge a formal protest",
+        "effects": [
+          {
+            "op": "opinion_other",
+            "value": -8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scholar",
+    "title": "Scholarly Breakthrough",
+    "scope": "nation",
+    "weight": 0.5,
+    "text": "A circle of scholars has made a remarkable discovery.",
+    "choices": [
+      {
+        "label": "Fund their work (-40 gold)",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -40
+          },
+          {
+            "op": "research",
+            "value": 35
+          }
+        ]
+      },
+      {
+        "label": "Publish quietly",
+        "effects": [
+          {
+            "op": "research",
+            "value": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winter",
+    "title": "Harsh Winter",
+    "scope": "nation",
+    "weight": 0.4,
+    "text": "Bitter cold grips the land. Stores run low.",
+    "choices": [
+      {
+        "label": "Ration supplies",
+        "effects": [
+          {
+            "op": "food",
+            "value": -35
+          },
+          {
+            "op": "stability_all",
+            "value": -2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alliance_aid",
+    "title": "Plea of an Ally",
+    "scope": "nation",
+    "weight": 0.35,
+    "needs_ally": true,
+    "text": "Your ally {other} asks for financial help in hard times.",
+    "choices": [
+      {
+        "label": "Send 60 gold",
+        "effects": [
+          {
+            "op": "gold",
+            "value": -60
+          },
+          {
+            "op": "opinion_other",
+            "value": 18
+          }
+        ]
+      },
+      {
+        "label": "Decline politely",
+        "effects": [
+          {
+            "op": "opinion_other",
+            "value": -6
+          }
+        ]
+      }
+    ]
+  }
+]

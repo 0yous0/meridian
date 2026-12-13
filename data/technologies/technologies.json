@@ -1,0 +1,408 @@
+{
+  "irrigation": {
+    "label": "Irrigation",
+    "category": "agriculture",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "food_mult": 0.15
+    },
+    "desc": "Canals and ditches raise farm yields."
+  },
+  "crop_rotation": {
+    "label": "Crop Rotation",
+    "category": "agriculture",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "irrigation"
+    ],
+    "effects": {
+      "food_mult": 0.15,
+      "pop_cap": 0.1
+    },
+    "desc": "Fallow cycles keep the soil fertile."
+  },
+  "granaries": {
+    "label": "Granaries",
+    "category": "agriculture",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "crop_rotation"
+    ],
+    "effects": {
+      "famine_resist": 0.5,
+      "stability": 2
+    },
+    "desc": "Stored grain cushions bad harvests and spoils more slowly."
+  },
+  "heavy_plow": {
+    "label": "Heavy Plough",
+    "category": "agriculture",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "granaries"
+    ],
+    "effects": {
+      "food_mult": 0.2
+    },
+    "desc": "Deep furrows open heavy soils."
+  },
+  "agronomy": {
+    "label": "Agronomy",
+    "category": "agriculture",
+    "tier": 5,
+    "cost": 125,
+    "requires": [
+      "heavy_plow"
+    ],
+    "effects": {
+      "food_mult": 0.2,
+      "pop_cap": 0.15
+    },
+    "desc": "Systematic, observed farming."
+  },
+  "roads": {
+    "label": "Roads",
+    "category": "infrastructure",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "move_speed": 0.1
+    },
+    "desc": "Packed-earth roads speed marches and supply."
+  },
+  "masonry": {
+    "label": "Masonry",
+    "category": "infrastructure",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "roads"
+    ],
+    "effects": {
+      "unlock": [
+        "walls"
+      ],
+      "fort_defense": 0.15
+    },
+    "desc": "Unlocks Walls and strengthens every fortification."
+  },
+  "seafaring": {
+    "label": "Seafaring",
+    "category": "infrastructure",
+    "tier": 2,
+    "cost": 34,
+    "requires": [],
+    "effects": {
+      "unlock": [
+        "port"
+      ],
+      "trade_mult": 0.1
+    },
+    "desc": "Unlocks Ports and sea transport."
+  },
+  "aqueducts": {
+    "label": "Aqueducts",
+    "category": "infrastructure",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "masonry"
+    ],
+    "effects": {
+      "pop_cap": 0.2
+    },
+    "desc": "Clean water lets cities grow larger."
+  },
+  "highways": {
+    "label": "Highways",
+    "category": "infrastructure",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "aqueducts"
+    ],
+    "effects": {
+      "supply_range": 1.0,
+      "move_speed": 0.2
+    },
+    "desc": "Armies stay supplied much further from home."
+  },
+  "bronze_arms": {
+    "label": "Bronze Arms",
+    "category": "military",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "army_attack": 0.08
+    },
+    "desc": "Better weapons for the levy."
+  },
+  "drilled_ranks": {
+    "label": "Drilled Ranks",
+    "category": "military",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "bronze_arms"
+    ],
+    "effects": {
+      "army_defense": 0.08,
+      "recruit_cap": 0.2
+    },
+    "desc": "Disciplined formations and faster mustering."
+  },
+  "siegecraft": {
+    "label": "Siegecraft",
+    "category": "military",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "drilled_ranks"
+    ],
+    "effects": {
+      "siege_power": 0.5
+    },
+    "desc": "Rams, towers and sappers."
+  },
+  "logistics_corps": {
+    "label": "Logistics Corps",
+    "category": "military",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "drilled_ranks"
+    ],
+    "effects": {
+      "supply_range": 1.0,
+      "move_speed": 0.15
+    },
+    "desc": "Dedicated baggage trains extend supply range."
+  },
+  "steel_arms": {
+    "label": "Steel Arms",
+    "category": "military",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "bronze_arms",
+      "metallurgy"
+    ],
+    "effects": {
+      "army_attack": 0.1,
+      "army_defense": 0.1
+    },
+    "desc": "Steel blades and armour."
+  },
+  "taxation": {
+    "label": "Taxation",
+    "category": "administration",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "tax_mult": 0.1
+    },
+    "desc": "Regular assessments and census rolls."
+  },
+  "bureaucracy": {
+    "label": "Bureaucracy",
+    "category": "administration",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "taxation"
+    ],
+    "effects": {
+      "unlock": [
+        "admin_center"
+      ],
+      "admin_capacity": 2
+    },
+    "desc": "Unlocks Administrative Centers; govern more territory."
+  },
+  "law_codes": {
+    "label": "Law Codes",
+    "category": "administration",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "bureaucracy"
+    ],
+    "effects": {
+      "stability": 4,
+      "admin_capacity": 1
+    },
+    "desc": "Written law calms restless provinces."
+  },
+  "civil_service": {
+    "label": "Civil Service",
+    "category": "administration",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "law_codes"
+    ],
+    "effects": {
+      "tax_mult": 0.1,
+      "admin_capacity": 2
+    },
+    "desc": "Trained officials run the provinces."
+  },
+  "statecraft": {
+    "label": "Statecraft",
+    "category": "administration",
+    "tier": 5,
+    "cost": 125,
+    "requires": [
+      "civil_service"
+    ],
+    "effects": {
+      "stability": 3,
+      "admin_capacity": 2
+    },
+    "desc": "Mature institutions of government."
+  },
+  "writing": {
+    "label": "Writing",
+    "category": "science",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "research_mult": 0.15
+    },
+    "desc": "Records and letters spread knowledge."
+  },
+  "scholarship": {
+    "label": "Scholarship",
+    "category": "science",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "writing"
+    ],
+    "effects": {
+      "unlock": [
+        "university"
+      ],
+      "research_mult": 0.1
+    },
+    "desc": "Unlocks Universities."
+  },
+  "mathematics": {
+    "label": "Mathematics",
+    "category": "science",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "scholarship"
+    ],
+    "effects": {
+      "research_mult": 0.2
+    },
+    "desc": "Numbers sharpen every craft."
+  },
+  "natural_philosophy": {
+    "label": "Natural Philosophy",
+    "category": "science",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "mathematics"
+    ],
+    "effects": {
+      "research_mult": 0.2,
+      "food_mult": 0.05
+    },
+    "desc": "Systematic study of the natural world."
+  },
+  "printing": {
+    "label": "Printing",
+    "category": "science",
+    "tier": 5,
+    "cost": 125,
+    "requires": [
+      "natural_philosophy"
+    ],
+    "effects": {
+      "research_mult": 0.25,
+      "stability": 2
+    },
+    "desc": "Knowledge reproduced at scale."
+  },
+  "toolmaking": {
+    "label": "Toolmaking",
+    "category": "industry",
+    "tier": 1,
+    "cost": 18,
+    "requires": [],
+    "effects": {
+      "unlock": [
+        "workshop"
+      ],
+      "prod_mult": 0.15
+    },
+    "desc": "Unlocks Workshops."
+  },
+  "metallurgy": {
+    "label": "Metallurgy",
+    "category": "industry",
+    "tier": 2,
+    "cost": 34,
+    "requires": [
+      "toolmaking"
+    ],
+    "effects": {
+      "prod_mult": 0.15
+    },
+    "desc": "Smelting and alloys."
+  },
+  "waterwheels": {
+    "label": "Waterwheels",
+    "category": "industry",
+    "tier": 3,
+    "cost": 56,
+    "requires": [
+      "metallurgy"
+    ],
+    "effects": {
+      "prod_mult": 0.2
+    },
+    "desc": "Mechanical power for mills and forges."
+  },
+  "guilds": {
+    "label": "Guilds",
+    "category": "industry",
+    "tier": 4,
+    "cost": 85,
+    "requires": [
+      "waterwheels"
+    ],
+    "effects": {
+      "trade_mult": 0.15,
+      "tax_mult": 0.05
+    },
+    "desc": "Organised crafts and merchants."
+  },
+  "manufactories": {
+    "label": "Manufactories",
+    "category": "industry",
+    "tier": 5,
+    "cost": 125,
+    "requires": [
+      "guilds"
+    ],
+    "effects": {
+      "prod_mult": 0.25,
+      "tax_mult": 0.1
+    },
+    "desc": "Large-scale organised production."
+  }
+}

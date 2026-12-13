@@ -1,0 +1,50 @@
+{
+  "infantry": {
+    "label": "Spearmen",
+    "attack": 1.0,
+    "defense": 1.1,
+    "cost": 40,
+    "mat": 0,
+    "upkeep": 3.3,
+    "speed": 1.0,
+    "siege": 1.0,
+    "requires": null,
+    "desc": "Reliable all-rounders. Strong against cavalry, vulnerable to archers."
+  },
+  "ranged": {
+    "label": "Archers",
+    "attack": 1.2,
+    "defense": 0.7,
+    "cost": 55,
+    "mat": 0,
+    "upkeep": 4.0,
+    "speed": 1.0,
+    "siege": 0.7,
+    "requires": null,
+    "desc": "Deadly against massed infantry, weak against cavalry charges."
+  },
+  "cavalry": {
+    "label": "Cavalry",
+    "attack": 1.6,
+    "defense": 0.9,
+    "cost": 90,
+    "mat": 10,
+    "upkeep": 5.7,
+    "speed": 1.5,
+    "siege": 0.3,
+    "requires": "horses",
+    "desc": "Fast shock troops that ride down archers. Needs Horses; poor in forests and mountains."
+  },
+  "siege": {
+    "label": "Siege Engines",
+    "attack": 0.5,
+    "defense": 0.3,
+    "cost": 150,
+    "mat": 20,
+    "upkeep": 7.0,
+    "speed": 0.7,
+    "siege": 6.0,
+    "requires": "iron",
+    "desc": "Essential for breaking walled cities. Needs Iron; fragile in open battle."
+  }
+}
