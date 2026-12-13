@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.spec
+saves/*.json
+saves/*.sav
+.vs/
+.idea/
